@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Freefall</string>
+    <string name="acc_label">Freefall 手机智能体</string>
+    <string name="acc_desc">开启后，Freefall 可以读取当前屏幕内容、截图，并按你的指令点击、滑动、输入文字和打开应用。只有在你下达任务时才会操作，随时可以在悬浮条上点“停止”。</string>
+    <string name="talk_label">Freefall 说话</string>
+    <string name="talk_short">说话</string>
+    <string name="talk_long">对 Freefall 说话</string>
+</resources>

@@ -1,17 +1,13 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# build output
+build/
+# downloaded by scripts/fetch_speech_assets.sh (too large for git)
+assets/models/
+native/
+# signing keys never go in git
+*.jks
+*.keystore
+*.p12
 local.properties
-
-.kotlin
+.DS_Store
+.idea/
+*.iml
