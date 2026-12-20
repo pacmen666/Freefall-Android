@@ -3,7 +3,7 @@
 **手机上的 AI 智能体：看懂屏幕、替你点击和输入，喊一声“高级搜索魔法”就能用语音使唤。**
 **An AI agent for your Android phone: it reads the screen, taps and types for you, and wakes up when you say “高级搜索魔法”.**
 
-[中文](#中文) · [English](#english)
+[中文](#中文) · [English](#english) · [⬇️ Download APK](https://github.com/pacmen666/Freefall-Android/releases/latest)
 
 ---
 
@@ -124,3 +124,14 @@ scripts/                   speech model / native library download
 tools/icon.py              app icon generator
 docs/                      development log
 ```
+
+---
+
+## License
+
+FreeFall is released under the [Apache License 2.0](LICENSE). Third-party components and speech models keep their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+FreeFall 以 [Apache 2.0](LICENSE) 协议开源。第三方组件和语音模型遵循各自的许可证，见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+If FreeFall helps you or someone in your family, a ⭐ star means a lot.
+
